@@ -116,3 +116,4 @@ App runs on `http://localhost:5173`
 
 - Passwords are currently stored as plain text. In production, use `bcrypt` to hash passwords.
 - This project is for learning purposes only.
+- <img width="578" height="578" alt="Screenshot (618)" src="https://github.com/user-attachments/assets/391f8330-a194-4334-912e-d77d62189bdc" />
